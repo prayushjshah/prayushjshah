@@ -15,7 +15,7 @@ Since then I have been building tools that make planning regulation machine-read
 |---|---|---|
 | [kochi_urban_equity_dashboard](https://github.com/prayushjshah/kochi_urban_equity_dashboard) | Transit access vs. wealth in Kochi from GTFS data, with [live dashboard](https://prayushjshah.github.io/kochi_urban_equity_dashboard/kochi_equity_dashboard_v3.html) | Python, pandas, scipy, Leaflet |
 | [Urban-Fabric-Intelligence-Engine](https://github.com/prayushjshah/Urban-Fabric-Intelligence-Engine) | Pingala: brief + site boundary → urban design, 3D model and guideline book | Python, TypeScript |
-| [tower-feasibility-engine](https://github.com/prayushjshah/tower-feasibility-engine) | Rules engine + FSI solver for podium-and-tower schemes, calibrated to a G+29 study (FSI 5.390 vs 5.406) | JS, Python, IFC |
+| [tower-feasibility-engine](https://github.com/prayushjshah/tower-feasibility-engine) | Rules engine + FSI solver for podium-and-tower schemes, calibrated to a G+29 study (engine FSI 5.390 vs. study 5.406) | JS, Python, IFC |
 | [topo-elevation-explorer](https://github.com/prayushjshah/topo-elevation-explorer) | Browser terrain explorer: open DEM data → 3D, STL/OBJ and DXF contours | MapLibre GL, JS |
 | [Floor-Plate-Generator](https://github.com/prayushjshah/Floor-Plate-Generator) | Plate boundary + unit mix → floor plans, from a 725-node design knowledge graph | JS |
 | [bhoomi-landscape-studio](https://github.com/prayushjshah/bhoomi-landscape-studio) | Planting design from slope, drainage, sun and climate data | TypeScript, Open-Meteo, terrain tiles |
